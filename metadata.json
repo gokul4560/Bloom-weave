@@ -1,0 +1,6 @@
+{
+  "name": "BloomWeave",
+  "description": "Where Nature Meets Elegance — An editorial e-commerce boutique uniting fresh botanical artistry with timeless fashion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
